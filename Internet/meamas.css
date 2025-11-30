@@ -1,0 +1,157 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #ffeef8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#questionContainer {
+  text-align: center;
+
+}
+
+h1 {
+  color: #6a1b9a;
+}
+
+.buttons {
+  margin-top: 20px;
+  position: relative;
+}
+
+button {
+  font-size: 18px;
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+#yesBtn {
+  background-color: #ba68c8;
+  color: white;
+}
+
+#noBtn {
+  background-color: #f48fb1;
+  color: white;
+  position: absolute;
+}
+
+/* Modal */
+.modal {
+  display: none; /* Oculto al inicio */
+  position: fixed;
+  z-index: 1;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background-color: #fff0f6;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.close {
+  color: #888;
+  float: right;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.close:hover {
+  color: #000;
+}
+
+
+#yesBtn:hover {
+  background-color: #81c784;
+  transform: scale(1.1);
+}
+
+#noBtn {
+  background-color: #ffccbc;
+  color: #d84315;
+}
+
+#noBtn:hover {
+  background-color: #ffab91;
+  transform: rotate(-5deg);
+}
+
+#heartLoader {
+  margin-top: 20px;
+  font-size: 22px;
+  display: none;
+  color: #ff80ab;
+}
+
+/* Modal */
+#modalContainer {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#modalContent {
+  background: #fff0f6;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: popIn 0.4s ease;
+}
+
+#modalContent p {
+  font-size: 22px;
+  color: #c2185b;
+}
+
+#modalContent img {
+  margin-top: 15px;
+  max-width: 250px;
+  border-radius: 15px;
+}
+
+#closeModal {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: #f48fb1;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#closeModal:hover {
+  background-color: #ec407a;
+  transform: scale(1.05);
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
